@@ -1,0 +1,21 @@
+# 26TH3923 - Lập trình thiết bị di động
+
+Kho lưu trữ mã nguồn các bài thực hành môn **Lập trình thiết bị di động (Android)**.
+
+## Thông tin sinh viên
+* **Họ và tên:** Hoàng Quang Huy
+* **Mã sinh viên:** 26TH3923
+* **GitHub:** [@huyhq26th](https://github.com/huyhq26th)
+
+## Môi trường phát triển
+* **IDE:** Android Studio
+* **Ngôn ngữ:** Java
+* **Minimum SDK:** API 24 (Android 7.0 Nougat)
+
+## Danh sách bài thực hành
+
+| STT | Thư mục | Nội dung | Trạng thái |
+| :-: | :--- | :--- | :---: |
+| 1 | `BTH_1` | Bài thực hành buổi 1 | Hoàn thành |
+| 2 | `buổi 2` | Bài thực hành buổi 2 | Hoàn thành |
+| 3 | `BaiTH7_ListView1` | Hiển thị danh sách tỉnh thành bằng `ListView`, `ArrayAdapter` và thông báo `Toast` | Hoàn thành |
