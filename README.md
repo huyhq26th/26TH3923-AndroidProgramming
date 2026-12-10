@@ -24,4 +24,5 @@ Kho lưu trữ mã nguồn các bài thực hành môn **Lập trình thiết b�
 ## Kết quả chạy ứng dụng
 
 ### Bài 8: RecyclerView danh sách tỉnh thành
-<img src="ảnh%20hoàn%20thành%20bài%208.png" width="300" />
+<img width="900" height="1600" alt="ảnh hoàn thành bài  8" src="https://github.com/user-attachments/assets/35c542f3-dc5c-43e6-afca-fed292847b99" />
+
