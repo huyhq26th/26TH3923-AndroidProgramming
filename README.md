@@ -19,3 +19,9 @@ Kho lưu trữ mã nguồn các bài thực hành môn **Lập trình thiết b�
 | 1 | `BTH_1` | Bài thực hành buổi 1 | Hoàn thành |
 | 2 | `buổi 2` | Bài thực hành buổi 2 | Hoàn thành |
 | 3 | `BaiTH7_ListView1` | Hiển thị danh sách tỉnh thành bằng `ListView`, `ArrayAdapter` và thông báo `Toast` | Hoàn thành |
+| 4 | `BaiTH8_RecyclerView` | Hiển thị danh sách tỉnh thành có hình ảnh bằng `RecyclerView`, `CardView` và `Adapter` | Hoàn thành |
+
+## Kết quả chạy ứng dụng
+
+### Bài 8: RecyclerView danh sách tỉnh thành
+![Kết quả Bài 8](<ảnh hoàn thành bài 8.png>)
