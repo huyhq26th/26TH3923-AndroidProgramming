@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp"
+    tools:context=".SecondActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:text="ACTIVITY 2"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvNhanDuLieu"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:text="Dữ liệu nhận được"
+        android:textSize="17sp" />
+
+    <EditText
+        android:id="@+id/edtPhanHoi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:hint="Nhập kết quả trả về cho Activity 1..."
+        android:minHeight="48dp" />
+
+    <Button
+        android:id="@+id/btnTraKetQua"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Gửi kết quả về Activity 1" />
+
+</LinearLayout>

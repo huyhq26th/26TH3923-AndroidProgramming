@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:text="ACTIVITY 1 - THỰC HÀNH INTENT"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/edtDuLieu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:hint="Nhập tên hoặc nội dung gửi sang Activity 2..."
+        android:minHeight="48dp" />
+
+    <Button
+        android:id="@+id/btnSangActivity2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1. Sang Activity 2 (Nhận kết quả trả về)" />
+
+    <TextView
+        android:id="@+id/tvKetQuaTraVe"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="24dp"
+        android:gravity="center"
+        android:text="Kết quả từ Activity 2: (Chưa có)"
+        android:textStyle="italic" />
+
+    <Button
+        android:id="@+id/btnMoWeb"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:text="2. ACTION_VIEW (Mở trang web)" />
+
+    <Button
+        android:id="@+id/btnGoiDien"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:text="3. ACTION_DIAL (Mở bàn phím gọi)" />
+
+    <Button
+        android:id="@+id/btnGuiSMS"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="4. ACTION_SENDTO (Soạn tin nhắn SMS)" />
+
+</LinearLayout>
